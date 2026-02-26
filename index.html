@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mnqobi Gamedze — Portfolio</title>
+  <meta name="description" content="Portfolio of Mnqobi Gamedze, international informatics applicant." />
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#121a33;
+      --text:#e9eeff;
+      --muted:#b9c2e5;
+      --accent:#7c5cff;
+      --accent2:#26d7a2;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 12px 30px rgba(0,0,0,.35);
+      --radius:16px;
+      --max:980px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background: radial-gradient(900px 500px at 20% 10%, rgba(124,92,255,.25), transparent 60%),
+                  radial-gradient(900px 500px at 80% 20%, rgba(38,215,162,.18), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 60px;}
+    header{display:flex; align-items:center; justify-content:space-between; gap:14px; position:sticky; top:0; padding:14px 0; backdrop-filter: blur(10px);}
+    .brand{display:flex; align-items:center; gap:10px; text-decoration:none;}
+    .dot{width:12px;height:12px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2)); box-shadow:0 0 0 6px rgba(124,92,255,.12)}
+    nav a{opacity:.9; text-decoration:none; margin-left:14px; font-size:14px}
+    nav a:hover{opacity:1; text-decoration:underline}
+
+    .hero{margin-top:18px; display:grid; grid-template-columns: 1.3fr .7fr; gap:18px;}
+    @media (max-width: 820px){ .hero{grid-template-columns:1fr;} header{position:static; backdrop-filter:none;} }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), transparent 40%), var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:18px;
+    }
+    h1{margin:0 0 8px; font-size:40px; line-height:1.1}
+    .tag{color:var(--muted); margin:0 0 14px; font-size:16px}
+    .pillrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .pill{padding:8px 10px; border:1px solid var(--border); border-radius:999px; font-size:13px; color:var(--muted); background:rgba(255,255,255,.03)}
+
+    .btnrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:10px 12px; border-radius:12px; border:1px solid var(--border);
+      text-decoration:none; font-weight:600; font-size:14px;
+      background:rgba(255,255,255,.03);
+    }
+    .btn.primary{background:linear-gradient(135deg,var(--accent), #4b3cff); border-color:transparent}
+    .btn:hover{transform:translateY(-1px)}
+
+    section{margin-top:18px}
+    h2{font-size:18px; margin:0 0 10px}
+    .grid{display:grid; grid-template-columns: 1fr 1fr; gap:18px}
+    @media (max-width: 820px){ .grid{grid-template-columns:1fr} }
+
+    .item{padding:14px; border-radius:14px; border:1px solid var(--border); background:rgba(255,255,255,.03)}
+    .item h3{margin:0 0 6px; font-size:16px}
+    .meta{color:var(--muted); font-size:13px; margin:0 0 10px}
+    ul{margin:0; padding-left:18px; color:var(--muted)}
+
+    footer{margin-top:22px; color:var(--muted); font-size:13px; text-align:center}
+    .sep{height:1px; background:var(--border); margin:14px 0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="dot"></span>
+        <strong>Mnqobi Gamedze</strong>
+      </a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top" class="hero">
+      <div class="card">
+        <h1>Mnqobi Gamedze</h1>
+        <p class="tag">Aspiring informatics student focused on AI, automation, and technology-driven solutions.</p>
+
+        <div class="pillrow">
+          <span class="pill">Applying: International Informatics (Taiwan)</span>
+          <span class="pill">Location: Mbabane, Eswatini</span>
+          <span class="pill">Email: gamedzemnqobi8@gmail.com</span>
+        </div>
+
+        <div class="btnrow">
+          <a class="btn primary" href="mailto:gamedzemnqobi8@gmail.com">Email me</a>
+          <a class="btn" href="[Link to your CV PDF]" target="_blank" rel="noreferrer">View CV</a>
+          <a class="btn" href="[GitHub link]" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="[LinkedIn link]" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+
+        <div class="sep"></div>
+
+        <section id="about">
+          <h2>About</h2>
+          <p style="color: var(--muted); margin:0">
+            I chose Informatics because it combines technology, data, and real-world problem solving skills, which aligns with my goals in digital innovation.
+            I chose Taiwan because of its strong reputation in technology and high-quality education, making it an ideal place to gain practical skills in a global tech environment.
+            My long-term goal is to apply what I learn to build technology-driven solutions that support growth and innovation across Africa.
+            
+
+          </p>
+        </section>
+      </div>
+
+      <aside class="card">
+        <h2>Highlights</h2>
+        <div class="item">
+          <h3>Strengths</h3>
+          <ul>
+            <li>Problem solving</li>
+            <li>Motivated, consistent learner</li>
+            <li>Strong interest in AI, automation, and technology-driven solutions</li>
+          </ul>
+        </div>
+        <div class="item" style="margin-top:12px">
+          <h3>Quick facts</h3>
+          <p class="meta">Replace these with your real details</p>
+          <ul>
+            <li>Languages: [English], [other]</li>
+            <li>Tools: [VS Code], [Git], …</li>
+            <li>Focus: [Web], [Data], [AI], …</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <section id="projects" class="card">
+      <h2>Future projects</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>AI chatbot for local shops</h3>
+          <p class="meta">Planned project • Focus: customer support and sales</p>
+          <ul>
+            <li>Goal: help small shops answer customer questions quickly and consistently.</li>
+            <li>Idea: a chatbot that can respond to FAQs, product availability, pricing, and store hours.</li>
+            <li>Learning focus: Python fundamentals, prompt design, and responsible AI use.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Automation tool for small businesses</h3>
+          <p class="meta">Planned project • Focus: reducing repetitive admin work</p>
+          <ul>
+            <li>Goal: automate simple workflows like follow-up messages, basic record tracking, and reminders.</li>
+            <li>Idea: lightweight automation scripts that save time and improve consistency.</li>
+            <li>Learning focus: Python automation, APIs, and testing.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <section id="education" class="card">
+        <h2>Education</h2>
+        <div class="item">
+          <h3>High school</h3>
+          <p class="meta">Completed • 2025</p>
+          <ul>
+            <li>Key subjects: Mathematics, Physics, English</li>
+            <li>Focus: building a strong academic foundation for informatics studies</li>
+          </ul>
+        </div>
+        <div class="item" style="margin-top:12px">
+          <h3>Courses & learning</h3>
+          <ul>
+            <li>[Course: intro to programming / CS50 / etc.]</li>
+            <li>[Course: data structures / web development / etc.]</li>
+          </ul>
+        </div>
+        <div class="item" style="margin-top:12px">
+          <h3>Extracurricular activities</h3>
+          <ul>
+            <li>Rugby — Scrum-half • Silver medal</li>
+            <li>Darts — Vice-captain • Two gold medals</li>
+            <li>Forex trading (personal learning and practice)</li>
+            <li>Community service: donations to World Vision</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Skills</h2>
+        <div class="item">
+          <h3>Technical</h3>
+          <ul>
+            <li>Python (basic, learning phase)</li>
+            <li>Interest: AI and automation</li>
+          </ul>
+        </div>
+        <div class="item" style="margin-top:12px">
+          <h3>Soft skills</h3>
+          <ul>
+            <li>Problem solving</li>
+            <li>Research and self-learning</li>
+            <li>Communication skills</li>
+            <li>Teamwork (Rugby and darts)</li>
+          </ul>
+        </div>
+      </section>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p style="color: var(--muted); margin-top:0">If you’d like to verify projects, request documents, or ask questions about my application, please reach out.</p>
+      <div class="item">
+        <p style="margin:0; color:var(--muted)">
+          Email: <a href="mailto:gamedzemnqobi8@gmail.com">gamedzemnqobi8@gmail.com</a><br>
+          GitHub: <a href="[GitHub link]" target="_blank" rel="noreferrer">[GitHub link]</a><br>
+          LinkedIn: <a href="[LinkedIn link]" target="_blank" rel="noreferrer">[LinkedIn link]</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      Last updated: <span id="updated"></span>
+    </footer>
+  </div>
+
+  <script>
+    // small detail: auto-fill "Last updated"
+    const d = new Date();
+    document.getElementById('updated').textContent = d.toLocaleDateString(undefined, {year:'numeric', month:'short', day:'2-digit'});
+  </script>
+</body>
+</html>
